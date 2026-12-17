@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const VALID_PRODUCT_IDS = ["123", "456", "789", "PROD-001", "PROD-2026"];
+const VALID_PRODUCT_IDS = ["741547063924", "999819958814", "599473162321"];
 
 function extractProductId(input) {
   const clean = input.trim();
